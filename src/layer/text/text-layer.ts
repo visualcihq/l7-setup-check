@@ -119,7 +119,7 @@ export class TextLayer implements Layer {
     this.positions = extractPositions(data);
     this.sizes = resolveFloats(data, options.getSize ?? 14);
     this.colors = resolveColors(data, options.getColor ?? '#333333', resolveOpacity(options));
-    this.outline = parseColor(options.outlineColor ?? '#00000000');
+    this.outline = parseColor(options.outlineColor ?? '#ffffffff');
     // 文本涉及的全部字符（图集按需生成）
     this.charSet = [...new Set(this.texts.join(''))];
   }
